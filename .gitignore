@@ -1,0 +1,7 @@
+node_modules/
+config.local.json
+logs/
+.playwright-mcp/
+profiles-map.md
+profiles-map.json
+profiles-notes.md

@@ -1,0 +1,15 @@
+{
+  "name": "playwright-servico-instalacao",
+  "private": true,
+  "type": "module",
+  "description": "Grava o token da Playwright Extension em cada perfil do Chrome e monta o config.local.json do serviço",
+  "scripts": {
+    "plano": "node setup-profiles.mjs",
+    "aplicar": "node setup-profiles.mjs --apply",
+    "mapa": "node setup-profiles.mjs --map-only"
+  },
+  "dependencies": {
+    "classic-level": "2.0.0"
+  },
+  "license": "MIT"
+}
